@@ -1,13 +1,13 @@
 {
-  "_readme": "Office availability for centre.tagsleaford.com. EDIT THIS FILE ONLY - index.html renders it automatically. status: available (Enquire button) | let (greyed out, still listed) | hidden (removed from page). Order = display order. After editing, commit to main; GitHub Pages redeploys in ~1 min.",
-  "updated": "2026-09-16",
+  "_readme": "Office availability for centre.tagsleaford.com. EDIT THIS FILE ONLY - index.html renders it automatically. status: available (Enquire button) | let (greyed out, still listed) | hidden (removed from page). Order = display order. After editing, commit to main; GitHub Pages redeploys in ~1 min. offer: optional banner {title,text,until YYYY-MM-DD} shown above the cards until the end of the until date, then it hides itself; delete the key to remove it.",
+  "updated": "2026-12-19",
   "offices": [
     {
       "floor": "First floor",
       "office": "Office 6",
       "size": "113 sq ft · 10.5 m²",
       "price": "£250",
-      "status": "available"
+      "status": "let"
     },
     {
       "floor": "Ground floor",
@@ -22,7 +22,7 @@
       "size": "185 sq ft · 17.2 m²",
       "price": "£325",
       "status": "available",
-      "note": "Available from 1 January 2027 — viewings by arrangement."
+      "note": "Available from 1 January 2027. Viewings by arrangement."
     },
     {
       "floor": "First floor",
@@ -43,7 +43,7 @@
       "office": "Office 1",
       "size": "207 sq ft · 19.2 m²",
       "price": "£325",
-      "status": "available"
+      "status": "let"
     },
     {
       "floor": "Ground floor",
@@ -57,8 +57,7 @@
       "office": "Office 13",
       "size": "288 sq ft · 26.8 m²",
       "price": "£450 + £45 internet",
-      "status": "available",
-      "note": "Available from 1 October 2026."
+      "status": "available"
     },
     {
       "floor": "Ground floor",
@@ -72,8 +71,8 @@
       "office": "Office 7",
       "size": "964 sq ft · 89.6 m²",
       "price": "£1,600",
-      "status": "let",
-      "note": "Three connected suites, let as one."
+      "status": "available",
+      "note": "Three connected suites, let as one. Available from 1 January 2027."
     },
     {
       "floor": "Something different",
@@ -83,5 +82,10 @@
       "status": "available",
       "note": "The building was Sleaford's old Police Station — and the original cells are still here. Rent one for storage: secure, characterful, and quite the story to tell."
     }
-  ]
+  ],
+  "offer": {
+    "title": "First month free",
+    "text": "Sign up for any office by 31 January 2027 and your first month's rent is on us.",
+    "until": "2027-01-31"
+  }
 }
