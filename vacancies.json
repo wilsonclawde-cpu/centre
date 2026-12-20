@@ -1,6 +1,6 @@
 {
-  "_readme": "Office availability for centre.tagsleaford.com. EDIT THIS FILE ONLY - index.html renders it automatically. status: available (Enquire button) | let (greyed out, still listed) | hidden (removed from page). Order = display order. After editing, commit to main; GitHub Pages redeploys in ~1 min. offer: optional banner {title,text,until YYYY-MM-DD} shown above the cards until the end of the until date, then it hides itself; delete the key to remove it.",
-  "updated": "2026-12-19",
+  "_readme": "Office availability for centre.tagsleaford.com. EDIT THIS FILE ONLY - index.html renders it automatically. status: available (Enquire button) | let (greyed out, still listed) | hidden (removed from page). Order = display order. After editing, commit to main; GitHub Pages redeploys in ~1 min. offer: optional banner {title,text,until YYYY-MM-DD} shown above the cards until the end of the until date, then it hides itself; delete the key to remove it. page: optional link to an office's own page (adds a \"Details\" link on the card). contact.whatsapp: mobile number in international format (e.g. 447700900123) to show a WhatsApp button on mobile; empty = hidden.",
+  "updated": "2026-12-20",
   "offices": [
     {
       "floor": "First floor",
@@ -64,7 +64,8 @@
       "office": "Office 10",
       "size": "429 sq ft · 39.9 m²",
       "price": "£800",
-      "status": "available"
+      "status": "available",
+      "page": "office-10-sleaford.html"
     },
     {
       "floor": "First floor",
@@ -72,7 +73,8 @@
       "size": "964 sq ft · 89.6 m²",
       "price": "£1,600",
       "status": "available",
-      "note": "Three connected suites, let as one. Available from 1 January 2027."
+      "note": "Three connected suites, let as one. Available from 1 January 2027.",
+      "page": "office-7-sleaford.html"
     },
     {
       "floor": "Something different",
@@ -87,5 +89,8 @@
     "title": "First month free",
     "text": "Sign up for any office by 31 January 2027 and your first month's rent is on us.",
     "until": "2027-01-31"
+  },
+  "contact": {
+    "whatsapp": ""
   }
 }
